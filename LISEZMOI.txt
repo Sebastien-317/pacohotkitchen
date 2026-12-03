@@ -1,0 +1,4 @@
+Site du studio Paco Hot Kitchen : https://pacohotkitchen.com
+Publié par GitHub Pages depuis la branche main de ce dépôt (depuis le 3 décembre 2026, à la place de Vercel).
+Ne pas modifier ici : ces pages sont générées par build.py dans le dépôt privé paco-hot-kitchen-site
+(python3 build.py, puis copier le contenu de public/ ici, en gardant CNAME et .nojekyll).
