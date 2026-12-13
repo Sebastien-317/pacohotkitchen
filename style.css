@@ -40,6 +40,9 @@ body.accueil,body.jeu,body.erreur{background:var(--rouge);color:var(--blanc)}
 .jeux{grid-area:jeux;align-self:end;display:flex;flex-direction:column}
 .jeux a{width:fit-content;font-weight:600;font-size:21px;line-height:1.35;text-decoration:none}
 .jeux a:hover{text-decoration:underline}
+.jeux .studio{font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;opacity:.75;margin-bottom:10px}
+.jeux a{display:flex;align-items:center;gap:12px;padding:4px 0}
+.jeux a img{width:36px;height:36px;border-radius:9px;flex:none}
 .mentions{grid-area:mentions;align-self:end;font-size:15px;text-decoration:none;opacity:.75}
 .mentions:hover{opacity:1;text-decoration:underline}
 
