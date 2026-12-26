@@ -38,10 +38,14 @@ body.accueil,body.jeu,body.erreur{background:var(--rouge);color:var(--blanc)}
 @media (max-height:740px){.paco .logo{height:min(46vh, 112vw);height:min(46svh, 112vw)}}
 .paco .logo{overflow:visible;touch-action:manipulation}
 .jeux{grid-area:jeux;align-self:end;display:flex;flex-direction:column}
-.jeux a{width:fit-content;font-weight:600;font-size:21px;line-height:1.35;text-decoration:none}
+.jeux a{width:fit-content;font-weight:600;line-height:1.35;text-decoration:none}
 .jeux a:hover{text-decoration:underline}
 .jeux .studio{font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;opacity:.75;margin-bottom:10px}
-.jeux a{display:flex;align-items:center;gap:12px;padding:4px 0}
+.appli + .appli{margin-top:8px}
+.appli .nom{display:flex;align-items:center;gap:12px;font-size:21px}
+.appli .stores{display:flex;gap:18px;padding-left:48px;margin-top:-5px}
+.appli .stores a{font-size:16px;font-weight:500;padding:3px 0;opacity:.85}
+.appli .stores a:hover{opacity:1}
 .jeux a img{width:36px;height:36px;border-radius:9px;flex:none}
 .mentions{grid-area:mentions;align-self:end;font-size:15px;text-decoration:none;opacity:.75}
 .mentions:hover{opacity:1;text-decoration:underline}
